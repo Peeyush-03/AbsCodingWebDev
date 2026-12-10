@@ -1,0 +1,18 @@
+body{
+    background-color: black;
+}
+h1{
+    color: white;
+}
+#p1{
+    color: green;
+}
+#p2{
+    color:orange;
+}
+#p3{
+    color: rgb(240, 240, 228);
+}
+#p4{
+    color: rgb(152, 152, 161);
+}
