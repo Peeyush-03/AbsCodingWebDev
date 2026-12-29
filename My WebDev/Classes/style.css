@@ -1,0 +1,19 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+hmtl,body{
+    height: 100%;
+    width: 100%;
+
+}
+.colorFont{
+    color: blue;
+    text-align: center;
+    font-weight: bold;
+}
+h3{
+    margin: 10px;
+    padding: 20px;
+    background-color: blanchedalmond;
+}p
